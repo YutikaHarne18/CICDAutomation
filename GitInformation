@@ -1,0 +1,103 @@
+
+1 - How to push the code and add remote repository in Git by using cmd
+
+first enter username and email
+	git config --global user.name"YutikaHarne18"
+	git config --global user.email"yutikaharne18@gmail.com"
+	
+then enter into the folder
+	cd FolderName
+	
+then initialize git
+	git init
+	
+then add the files to repository it is called stagging and commit in git
+	git add * //for adding all file
+	git add filename.extension //for adding specific file
+	
+then add the repository and push the committed code
+	git remote add origin https://github.com/YutikaHarne18/GitDemo.git //use link given in the repository
+	git push origin master
+	
+
+
+2 - How to get import project in ecplise from git
+
+Open cmd and enter below command
+	git clone https://github.com/YutikaHarne18/GitDemo.git(This link is available in repository)
+press enter and open the folder where git folder is stored and then go to eclipse and import -> general -> Existing project into workspace
+
+
+
+3 - After edding code in project how to push the updated code in git
+
+first enter the path of eddited project
+	cd C:\Users\ASUS\GitDemo(this is path of my eddited project)
+	
+then enter commad for stagging
+	git add *
+	
+then enter command to check status
+	git status
+	
+then enter command to commit
+	git commit -m "this is commit from yutika"(enter message like this in double coln)
+	
+then push the code back in the branch it exist
+	git push origin master(master is my branch name)
+	
+now finally got to git and check the project whether updated code is reflecting or not
+	
+	
+
+4 - How will you pull the eddited code from another person to your existing project
+
+First enter into the folder of your repository
+	cd GitDemo(gitDemo is my repository name)
+
+Enter the below command
+	git pull origin master(master is my branch name)
+	
+	
+	
+5 - How will your project switch to another branch
+
+enter the command to create new branch
+	git checkout -b develop(develop is my branch name)
+but if you want to switch to the already created branch
+	git checkout develop(branch name)
+if you want to delete branch
+	git branch -d develop (branch name)
+	
+and after that to see the branch created or not
+	git branch
+	
+and the by adding stagging , commit and push we can see the project in newly created branch
+	git add *
+	git commit -m develop(new branch name)
+	git push origin develop (new branch name)
+	
+	
+	
+6 - how to merge the branch to original branch
+
+first enter in main branch 
+	git checkout master(main branch name)
+
+then check everything is upto date
+		git pull origin master(main branch name)
+		
+then to merge branch
+	git merge develop(another branch name)
+	
+then incase you created new file in project after merging
+	git add *
+	
+then check status
+	git status
+	
+then commit the final changes after merge
+	git commit - m "Final commit by Yutika"(Message for final commit)
+	
+then push the code to branch
+	git push origin master
